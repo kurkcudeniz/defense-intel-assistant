@@ -1,0 +1,12 @@
+sentence-transformers
+rank-bm25
+anthropic
+python-dotenv
+ragas
+datasets
+langchain-anthropic
+langchain-huggingface
+qdrant-client
+fastapi
+uvicorn
+pypdf

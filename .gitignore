@@ -1,0 +1,23 @@
+# Ortam değişkenleri (API key'ler)
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Veri
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Model dosyaları
+*.bin
+*.safetensors
