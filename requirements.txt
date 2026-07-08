@@ -10,3 +10,4 @@ qdrant-client
 fastapi
 uvicorn
 pypdf
+pymupdf
